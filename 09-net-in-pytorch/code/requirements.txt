@@ -1,0 +1,7 @@
+# Packages for the Lecture 09 lab. Install inside your virtual environment:
+#   pip install -r requirements.txt
+numpy>=1.26
+matplotlib>=3.8
+pytest>=8.0
+scikit-learn>=1.4
+torch>=2.4
